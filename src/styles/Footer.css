@@ -1,37 +1,38 @@
 footer {
   background: var(--ink);
-  border-top: 1px solid var(--border);
-  color: var(--muted);
-  padding: 32px 24px 28px;
+  color: #c9c4b3;
+  padding: 36px 24px 30px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
 }
 
 .footer-links {
-  gap: 10px;
+  gap: 14px;
 }
 
 .footer-links a {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 6px 9px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border);
-  color: var(--muted);
-  font-size: 0.78rem;
-  text-decoration: none;
-  transition: color 0.15s ease, border-color 0.15s ease;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid #46422f;
+  color: #c9c4b3;
+  font-size: 1.1rem;
+  transition: color 0.15s ease, border-color 0.15s ease,
+    background 0.15s ease;
 }
 
 .footer-links a:hover {
-  color: var(--accent);
+  color: #fff;
   border-color: var(--accent);
+  background: var(--accent);
 }
 
 .footer-line {
-  font-size: 0.76rem;
-  color: var(--muted);
+  font-size: 0.8rem;
+  color: #8a8471;
 }

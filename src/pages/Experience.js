@@ -67,10 +67,10 @@ const timeline = [
 export default function Experience() {
   return (
     <section id="Experience" className="experience-section page-background">
-      <span className="section-eyebrow">career_path</span>
+      <span className="section-eyebrow">Career Path</span>
       <h1 className="section-heading">Experience</h1>
       <p className="section-sub">
-        A log of where I&rsquo;ve built, automated, troubleshot, and shipped.
+        Where I&rsquo;ve built, automated, troubleshot, and shipped.
       </p>
 
       <div className="timeline">
@@ -96,8 +96,8 @@ export default function Experience() {
             </div>
             <div className="panel timeline-card">
               <div className="panel-bar timeline-card-bar">
-                <span className="timeline-path">
-                  ~/experience/{item.company.toLowerCase().replace(/[^a-z0-9]+/g, "-")}
+                <span className="panel-title">
+                  {item.education ? "Education" : "Role"}
                 </span>
                 <span
                   className={`tag timeline-period ${
@@ -118,9 +118,7 @@ export default function Experience() {
                 </p>
                 <ul className="timeline-points">
                   {item.points.map((point, i) => (
-                    <li key={i}>
-                      <span className="timeline-arrow">&gt;</span> {point}
-                    </li>
+                    <li key={i}>{point}</li>
                   ))}
                 </ul>
                 {item.tags && (

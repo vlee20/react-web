@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 
 const skillGroups = [
   {
-    title: "ecommerce_ops",
+    title: "E-commerce Ops",
     items: [
       "Shopify",
       "Order Processing",
@@ -15,7 +15,7 @@ const skillGroups = [
     ],
   },
   {
-    title: "it_support",
+    title: "IT Support",
     items: [
       "Hardware Troubleshooting",
       "OS Configuration (Win/Linux)",
@@ -25,16 +25,16 @@ const skillGroups = [
     ],
   },
   {
-    title: "networking",
+    title: "Networking",
     badge: "CCNA in progress",
     items: ["DNS", "SSL/TLS", "TCP/IP", "Server Configuration", "Nginx"],
   },
   {
-    title: "programming",
+    title: "Programming",
     items: ["Python", "JavaScript", "SQL", "HTML/CSS", "C++", "Go"],
   },
   {
-    title: "systems_cloud",
+    title: "Systems & Cloud",
     items: [
       "Linux (Ubuntu)",
       "GCP Compute Engine",
@@ -44,15 +44,15 @@ const skillGroups = [
     ],
   },
   {
-    title: "databases",
+    title: "Databases",
     items: ["MySQL", "MSSQL", "MongoDB", "Firestore"],
   },
   {
-    title: "frontend_ui",
+    title: "Frontend & UI",
     items: ["React", "Radix UI", "Bootstrap", "Vite", "Responsive Design"],
   },
   {
-    title: "productivity",
+    title: "Productivity",
     items: [
       "Microsoft Office 365",
       "Google Workspace",
@@ -65,31 +65,29 @@ const skillGroups = [
 export default function Skills() {
   return (
     <section id="Skills" className="skills-section">
-      <span className="section-eyebrow">toolbox</span>
+      <span className="section-eyebrow">Toolbox</span>
       <h1 className="section-heading">Skills</h1>
       <p className="section-sub">
-        The languages, platforms, and protocols I work with &mdash; from
-        application code down to the network layer.
+        The platforms, languages, and protocols I work with &mdash; from
+        storefront operations to the network layer.
       </p>
       <div className="skills-grid">
         {skillGroups.map((group, idx) => (
           <motion.div
-            className="panel skill-group"
+            className="skill-group"
             key={group.title}
             initial={{ opacity: 0, y: 16 }}
             whileInView={{
               opacity: 1,
               y: 0,
-              transition: { duration: 0.4, delay: idx * 0.06 },
+              transition: { duration: 0.4, delay: idx * 0.05 },
             }}
             viewport={{ once: true, margin: "-60px" }}
           >
-            <div className="panel-bar skill-group-bar">
-              <span className="panel-title skill-group-path">
-                $ skills --cat={group.title}
-              </span>
+            <div className="skill-group-head">
+              <h3 className="skill-group-title">{group.title}</h3>
               {group.badge && (
-                <span className="tag tag-amber skill-group-badge">
+                <span className="tag tag-green skill-group-badge">
                   {group.badge}
                 </span>
               )}

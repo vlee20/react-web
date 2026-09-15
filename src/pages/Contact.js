@@ -5,7 +5,7 @@ import { motion } from "motion/react";
 export default function Contact() {
   return (
     <section id="Contact" className="contact-section page-background">
-      <span className="section-eyebrow">get_in_touch</span>
+      <span className="section-eyebrow">Get In Touch</span>
       <h1 className="section-heading">Contact</h1>
       <p className="section-sub">
         Let&rsquo;s connect &mdash; I&rsquo;m always open to new
@@ -18,49 +18,43 @@ export default function Contact() {
         whileInView={{ opacity: 1, y: 0, transition: { duration: 0.4 } }}
         viewport={{ once: true }}
       >
-        <div className="panel-bar">
-          <span className="panel-dot panel-dot-r" />
-          <span className="panel-dot panel-dot-y" />
-          <span className="panel-dot panel-dot-g" />
-          <span className="panel-title">$ cat contact.json</span>
-        </div>
         <div className="contact-info">
           <p>
-            <span className="contact-key">"email"</span>
-            <a href="mailto:vlee20@protonmail.com">"vlee20@protonmail.com"</a>
+            <span className="contact-key">Email</span>
+            <a href="mailto:vlee20@protonmail.com">vlee20@protonmail.com</a>
           </p>
           <p>
-            <span className="contact-key">"phone"</span>
-            <a href="tel:+16267577482">"+1 (626) 757-7482"</a>
+            <span className="contact-key">Phone</span>
+            <a href="tel:+16267577482">+1 (626) 757-7482</a>
           </p>
           <p>
-            <span className="contact-key">"linkedin"</span>
+            <span className="contact-key">LinkedIn</span>
             <a
               href="https://www.linkedin.com/in/vlee20"
               target="_blank"
               rel="noopener noreferrer"
             >
-              "linkedin.com/in/vlee20"
+              linkedin.com/in/vlee20
             </a>
           </p>
           <p>
-            <span className="contact-key">"github"</span>
+            <span className="contact-key">GitHub</span>
             <a
               href="https://github.com/vlee20"
               target="_blank"
               rel="noopener noreferrer"
             >
-              "github.com/vlee20"
+              github.com/vlee20
             </a>
           </p>
           <p>
-            <span className="contact-key">"resume"</span>
+            <span className="contact-key">Resume</span>
             <a
               href={process.env.PUBLIC_URL + "/resume.pdf"}
               target="_blank"
               rel="noopener noreferrer"
             >
-              "download.pdf"
+              Download PDF
             </a>
           </p>
         </div>

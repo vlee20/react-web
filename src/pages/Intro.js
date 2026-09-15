@@ -12,6 +12,12 @@ const roles = [
   "CCNA Candidate",
 ];
 
+const metaRows = [
+  { label: "Status", value: "Available for hire" },
+  { label: "Based", value: "Los Angeles, CA" },
+  { label: "Focus", value: "E-commerce & Automation" },
+];
+
 function RotatingRole({ words }) {
   const [wordIdx, setWordIdx] = useState(0);
   const [text, setText] = useState("");
@@ -37,59 +43,55 @@ function RotatingRole({ words }) {
     return () => clearTimeout(timeout);
   }, [text, deleting, wordIdx, words]);
 
-  return (
-    <span className="hero-role-type">
-      {text}
-      <span className="hero-cursor" aria-hidden="true" />
-    </span>
-  );
+  return <span className="hero-role-type">{text}</span>;
 }
 
 export default function Intro() {
   return (
     <section id="Intro" className="hero">
-      <div className="hero-inner">
-        {/* Left: boot-sequence terminal */}
-        <motion.div
-          className="hero-copy"
-          initial={{ opacity: 0, y: 20 }}
+      <div className="hero-masthead">
+        <motion.p
+          className="hero-kicker"
+          initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0, transition: { duration: 0.5 } }}
           viewport={{ once: true }}
         >
-          <div className="panel hero-terminal">
-            <div className="panel-bar">
-              <span className="panel-dot panel-dot-r" />
-              <span className="panel-dot panel-dot-y" />
-              <span className="panel-dot panel-dot-g" />
-              <span className="panel-title">vincent@lee:~$</span>
-            </div>
-            <div className="hero-terminal-body">
-              <p className="hero-line">
-                <span className="hero-prompt">$</span> whoami
-              </p>
-              <p className="hero-out hero-name">Vincent Lee</p>
+          Automating the busywork so the real work gets done.
+        </motion.p>
+        <motion.h1
+          className="hero-name"
+          initial={{ opacity: 0, y: 14 }}
+          whileInView={{
+            opacity: 1,
+            y: 0,
+            transition: { duration: 0.5, delay: 0.08 },
+          }}
+          viewport={{ once: true }}
+        >
+          Vincent Lee
+        </motion.h1>
+      </div>
 
-              <p className="hero-line">
-                <span className="hero-prompt">$</span> cat role.txt
-              </p>
-              <p className="hero-out hero-role">
-                <RotatingRole words={roles} />
-              </p>
-
-              <p className="hero-line">
-                <span className="hero-prompt">$</span> cat status.txt
-              </p>
-              <p className="hero-out">
-                <span className="hero-status-dot" />
-                [ONLINE] available for new opportunities
-              </p>
-            </div>
-          </div>
+      <div className="hero-inner">
+        <motion.div
+          className="hero-copy"
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{
+            opacity: 1,
+            y: 0,
+            transition: { duration: 0.5, delay: 0.16 },
+          }}
+          viewport={{ once: true }}
+        >
+          <span className="hero-role-badge">
+            <RotatingRole words={roles} />
+          </span>
 
           <p className="hero-bio">
-            I run e-commerce operations and build the automation behind
-            them &mdash; managing Shopify platforms, SKU-level product data,
-            and order/return tracking, while writing Python scripts and
+            <span className="hero-dropcap">I</span> run e-commerce
+            operations and build the automation behind them &mdash;
+            managing Shopify platforms, SKU-level product data, and
+            order/return tracking, while writing Python scripts and
             cloud-integrated tooling that cut out manual work. I also bring
             software engineering and IT support experience, and I&rsquo;m
             currently pursuing the Cisco CCNA.
@@ -97,7 +99,7 @@ export default function Intro() {
 
           <div className="hero-actions">
             <a href="#Projects" className="btn btn-primary">
-              [ View Work ]
+              View My Work
             </a>
             <a
               href={process.env.PUBLIC_URL + "/resume.pdf"}
@@ -105,8 +107,17 @@ export default function Intro() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              [ &darr; Resume ]
+              Download Resume
             </a>
+          </div>
+
+          <div className="hero-meta">
+            {metaRows.map((row) => (
+              <div className="hero-meta-row" key={row.label}>
+                <span className="hero-meta-label">{row.label}</span>
+                <span className="hero-meta-value">{row.value}</span>
+              </div>
+            ))}
           </div>
 
           <div className="hero-social">
@@ -116,7 +127,7 @@ export default function Intro() {
               rel="noopener noreferrer"
               aria-label="GitHub"
             >
-              [ <i className="bi bi-github" /> GH ]
+              <i className="bi bi-github" />
             </a>
             <a
               href="https://www.linkedin.com/in/vlee20"
@@ -124,31 +135,29 @@ export default function Intro() {
               rel="noopener noreferrer"
               aria-label="LinkedIn"
             >
-              [ <i className="bi bi-linkedin" /> LI ]
+              <i className="bi bi-linkedin" />
             </a>
             <a href="#Contact" aria-label="Email">
-              [ <i className="bi bi-envelope-fill" /> MAIL ]
+              <i className="bi bi-envelope-fill" />
             </a>
           </div>
         </motion.div>
 
-        {/* Right: HUD-framed portrait */}
         <motion.div
           className="hero-visual"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0, transition: { duration: 0.5, delay: 0.1 } }}
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{
+            opacity: 1,
+            y: 0,
+            transition: { duration: 0.5, delay: 0.22 },
+          }}
           viewport={{ once: true }}
         >
           <div className="hero-frame">
-            <span className="hero-frame-corner tl" aria-hidden="true" />
-            <span className="hero-frame-corner tr" aria-hidden="true" />
-            <span className="hero-frame-corner bl" aria-hidden="true" />
-            <span className="hero-frame-corner br" aria-hidden="true" />
-            <div className="hero-frame-label">
-              <span className="hero-status-dot" /> cam_01 // profile.jpg
-            </div>
+            <span className="hero-badge-dot">Available</span>
             <img src={avatar} alt="Vincent Lee" className="hero-avatar" />
           </div>
+          <p className="hero-caption">Vincent Lee &middot; Los Angeles, CA</p>
           <div className="hero-tags">
             {focusTags.map((tag) => (
               <span key={tag} className="tag">

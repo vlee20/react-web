@@ -10,20 +10,22 @@ export default function Footer() {
           href="https://github.com/vlee20"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="GitHub"
         >
-          [ <i className="bi bi-github" /> GH ]
+          <i className="bi bi-github" />
         </a>
         <a
           href="https://www.linkedin.com/in/vlee20/"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="LinkedIn"
         >
-          [ <i className="bi bi-linkedin" /> LI ]
+          <i className="bi bi-linkedin" />
         </a>
       </div>
       <div className="center-horizontal footer-line">
-        © 2026 vincent.lee &mdash; built with react, deployed via github
-        actions
+        &copy; 2026 Vincent Lee &mdash; Built with React, deployed via
+        GitHub Actions
       </div>
     </footer>
   );

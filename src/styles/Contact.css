@@ -9,19 +9,20 @@
 .contact-card {
   max-width: 480px;
   width: 100%;
+  border-width: 2px;
+  border-color: var(--heading);
 }
 
 .contact-info {
-  padding: 18px 22px 20px;
-  font-size: 0.88rem;
+  padding: 8px 26px;
 }
 
 .contact-info p {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: baseline;
   gap: 12px;
-  padding: 11px 0;
+  padding: 16px 0;
   margin: 0;
   border-bottom: 1px solid var(--border);
 }
@@ -31,11 +32,17 @@
 }
 
 .contact-key {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
   color: var(--muted);
 }
 
 .contact-info a {
-  color: var(--accent);
+  font-family: var(--display);
+  font-weight: 700;
+  color: var(--heading);
   text-decoration: none;
   transition: color 0.15s ease;
   word-break: break-word;
@@ -43,8 +50,7 @@
 }
 
 .contact-info a:hover {
-  color: var(--accent-hover);
-  text-decoration: underline;
+  color: var(--accent);
 }
 
 @media screen and (max-width: 600px) {
@@ -52,7 +58,7 @@
     padding: 56px 16px;
   }
   .contact-info {
-    padding: 16px;
+    padding: 4px 18px;
   }
   .contact-info p {
     flex-direction: column;

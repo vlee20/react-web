@@ -17,7 +17,7 @@
   position: relative;
   display: flex;
   gap: 20px;
-  padding-bottom: 28px;
+  padding-bottom: 32px;
 }
 
 .timeline-item:last-child {
@@ -25,17 +25,19 @@
 }
 
 .timeline-gutter {
-  flex: 0 0 32px;
+  flex: 0 0 48px;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
 .timeline-index {
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--muted);
-  margin-bottom: 8px;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: var(--border-strong);
+  margin-bottom: 10px;
 }
 
 .timeline-item.is-current .timeline-index {
@@ -44,7 +46,7 @@
 
 .timeline-rule {
   flex: 1;
-  width: 1px;
+  width: 2px;
   background: var(--border);
   min-height: 20px;
 }
@@ -65,11 +67,6 @@
   gap: 8px;
 }
 
-.timeline-path {
-  font-size: 0.76rem;
-  color: var(--muted);
-}
-
 .timeline-period {
   flex: 0 0 auto;
 }
@@ -80,41 +77,43 @@
 
 .timeline-role {
   margin: 0 0 4px;
-  font-size: 1.05rem;
+  font-family: var(--display);
+  font-size: 1.15rem;
   color: var(--heading);
   font-weight: 700;
 }
 
 .timeline-company {
   margin: 0;
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   color: var(--accent);
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .timeline-location {
   color: var(--muted);
+  font-weight: 400;
 }
 
 .timeline-points {
   margin: 16px 0 0;
-  padding: 0;
-  list-style: none;
+  padding-left: 18px;
+  list-style: disc;
 }
 
 .timeline-points li {
   color: var(--text);
-  font-size: 0.88rem;
-  line-height: 1.65;
-  margin-bottom: 10px;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  margin-bottom: 9px;
+}
+
+.timeline-points li::marker {
+  color: var(--accent);
 }
 
 .timeline-points li:last-child {
   margin-bottom: 0;
-}
-
-.timeline-arrow {
-  color: var(--accent);
 }
 
 .timeline-tags {
@@ -130,6 +129,12 @@
   }
   .timeline-item {
     gap: 12px;
+  }
+  .timeline-gutter {
+    flex-basis: 34px;
+  }
+  .timeline-index {
+    font-size: 1.2rem;
   }
   .timeline-card-body {
     padding: 16px;
