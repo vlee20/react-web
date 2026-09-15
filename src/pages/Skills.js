@@ -1,12 +1,21 @@
 import "../styles/styles.css";
 import "../styles/Skills.css";
 import { motion } from "motion/react";
-import "bootstrap-icons/font/bootstrap-icons.css";
 
 const skillGroups = [
   {
-    icon: "bi-headset",
-    title: "IT Support",
+    title: "ecommerce_ops",
+    items: [
+      "Shopify",
+      "Order Processing",
+      "SKU / Inventory Mgmt",
+      "Multi-channel Platforms",
+      "Customer Support",
+      "Excel & Google Sheets",
+    ],
+  },
+  {
+    title: "it_support",
     items: [
       "Hardware Troubleshooting",
       "OS Configuration (Win/Linux)",
@@ -16,19 +25,16 @@ const skillGroups = [
     ],
   },
   {
-    icon: "bi-hdd-network",
-    title: "Networking",
+    title: "networking",
     badge: "CCNA in progress",
     items: ["DNS", "SSL/TLS", "TCP/IP", "Server Configuration", "Nginx"],
   },
   {
-    icon: "bi-code-slash",
-    title: "Programming",
+    title: "programming",
     items: ["Python", "JavaScript", "SQL", "HTML/CSS", "C++", "Go"],
   },
   {
-    icon: "bi-cloud-check",
-    title: "Systems & Cloud",
+    title: "systems_cloud",
     items: [
       "Linux (Ubuntu)",
       "GCP Compute Engine",
@@ -38,18 +44,15 @@ const skillGroups = [
     ],
   },
   {
-    icon: "bi-database",
-    title: "Databases",
+    title: "databases",
     items: ["MySQL", "MSSQL", "MongoDB", "Firestore"],
   },
   {
-    icon: "bi-window-stack",
-    title: "Frontend & UI",
+    title: "frontend_ui",
     items: ["React", "Radix UI", "Bootstrap", "Vite", "Responsive Design"],
   },
   {
-    icon: "bi-tools",
-    title: "Productivity & Tools",
+    title: "productivity",
     items: [
       "Microsoft Office 365",
       "Google Workspace",
@@ -62,7 +65,7 @@ const skillGroups = [
 export default function Skills() {
   return (
     <section id="Skills" className="skills-section">
-      <span className="section-eyebrow">Toolbox</span>
+      <span className="section-eyebrow">toolbox</span>
       <h1 className="section-heading">Skills</h1>
       <p className="section-sub">
         The languages, platforms, and protocols I work with &mdash; from
@@ -71,28 +74,29 @@ export default function Skills() {
       <div className="skills-grid">
         {skillGroups.map((group, idx) => (
           <motion.div
-            className={`skill-group ${group.badge ? "skill-group-featured" : ""}`}
+            className="panel skill-group"
             key={group.title}
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{
               opacity: 1,
               y: 0,
-              transition: { duration: 0.5, delay: idx * 0.08 },
+              transition: { duration: 0.4, delay: idx * 0.06 },
             }}
             viewport={{ once: true, margin: "-60px" }}
           >
-            <div className="skill-group-head">
-              <span className="skill-group-icon">
-                <i className={`bi ${group.icon}`} />
+            <div className="panel-bar skill-group-bar">
+              <span className="panel-title skill-group-path">
+                $ skills --cat={group.title}
               </span>
-              <h3 className="skill-group-title">{group.title}</h3>
               {group.badge && (
-                <span className="skill-group-badge">{group.badge}</span>
+                <span className="tag tag-amber skill-group-badge">
+                  {group.badge}
+                </span>
               )}
             </div>
             <div className="skill-pills">
               {group.items.map((item) => (
-                <span key={item} className="skill-pill">
+                <span key={item} className="tag">
                   {item}
                 </span>
               ))}

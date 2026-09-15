@@ -83,38 +83,43 @@
   }
 }
 
-/* Shared section heading + eyebrow */
+/* Shared section heading + eyebrow — styled as a terminal comment/command */
 .section-eyebrow {
   display: block;
   text-align: center;
-  text-transform: uppercase;
-  letter-spacing: 2.5px;
-  font-size: 0.78rem;
-  font-weight: 700;
+  text-transform: lowercase;
+  letter-spacing: 0.5px;
+  font-size: 0.82rem;
+  font-weight: 500;
   color: var(--accent);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.section-eyebrow::before {
+  content: "// ";
+  color: var(--muted);
 }
 
 .section-heading {
   text-align: center;
-  font-size: clamp(1.9rem, 4vw, 2.5rem);
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
   font-weight: 700;
   color: var(--heading);
-  letter-spacing: -0.5px;
+  letter-spacing: -0.3px;
   margin: 0 0 12px;
 }
 
 .section-sub {
   text-align: center;
   color: var(--muted);
-  font-size: 1.05rem;
+  font-size: 0.95rem;
   max-width: 560px;
   margin: 0 auto 52px;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 body {
-  font-size: 16px;
+  font-size: 15px;
   color: var(--text);
 }
 
@@ -136,4 +141,76 @@ p {
   h1 {
     font-size: 1.2em;
   }
+}
+
+/* ---------- Shared terminal-panel component ----------
+   Reused by Experience, Skills, Certifications, Projects, Contact
+   so the "window with a title bar" motif is a system, not a one-off. */
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.panel-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  background: var(--panel-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.panel-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.panel-dot-r {
+  background: #4a3030;
+}
+.panel-dot-y {
+  background: #4a4130;
+}
+.panel-dot-g {
+  background: #2f4536;
+}
+
+.panel-title {
+  margin-left: 8px;
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+/* Bracket tag — replaces the old pill/chip pattern everywhere */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  line-height: 1;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 9px;
+  transition: border-color 0.15s ease, color 0.15s ease,
+    background 0.15s ease;
+}
+
+.tag:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.tag-accent {
+  color: var(--accent);
+  border-color: var(--accent-ring);
+  background: var(--accent-soft);
+}
+
+.tag-amber {
+  color: var(--accent-2);
+  border-color: var(--accent-2-ring);
+  background: var(--accent-2-soft);
 }

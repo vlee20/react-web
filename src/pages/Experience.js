@@ -1,4 +1,5 @@
 import "../styles/Experience.css";
+import "../styles/styles.css";
 import { motion } from "motion/react";
 
 const timeline = [
@@ -9,11 +10,21 @@ const timeline = [
     period: "Aug 2025 – Present",
     current: true,
     points: [
-      "Developed Python automation scripts to parse PDF documents and populate form data, eliminating manual entry errors and improving processing efficiency.",
-      "Maintained CMS records and coordinated with internal teams to ensure accurate information and consistent cross-departmental support.",
-      "Managed multi-channel platform operations, troubleshooting order and data discrepancies across integrated systems.",
+      "Developed Python automation scripts to parse PDF documents and populate return-form data, eliminating manual entry errors and improving processing efficiency.",
+      "Managed day-to-day Shopify platform operations — order processing, product listing maintenance, inventory updates, and platform compliance across multiple sales channels.",
+      "Maintained accurate SKU-level product data (titles, descriptions, pricing, variants, inventory levels), reviewing listings regularly to keep content correct and current.",
+      "Tracked order and return data in Excel and Google Sheets, flagging discrepancies and escalating listing, inventory, and checkout issues across integrated platforms until fully resolved.",
+      "Assisted with promotional setups, discount processing, and seasonal order surges, coordinating with internal teams for accurate, timely fulfillment.",
+      "Responded to customer inquiries pre- and post-sale via storefront channels while maintaining CMS records and cross-departmental communication with Sales, Marketing, and Operations.",
     ],
-    tags: ["Python", "PDF Automation", "CMS", "Platform Ops"],
+    tags: [
+      "Shopify",
+      "Python Automation",
+      "SKU / Inventory",
+      "Excel & Sheets",
+      "Customer Support",
+      "CMS",
+    ],
   },
   {
     role: "Software Engineer",
@@ -56,10 +67,10 @@ const timeline = [
 export default function Experience() {
   return (
     <section id="Experience" className="experience-section page-background">
-      <span className="section-eyebrow">Career Path</span>
-      <h1 className="experience-title">Experience</h1>
-      <p className="experience-subtitle">
-        A timeline of where I&rsquo;ve built, automated, and shipped.
+      <span className="section-eyebrow">career_path</span>
+      <h1 className="section-heading">Experience</h1>
+      <p className="section-sub">
+        A log of where I&rsquo;ve built, automated, troubleshot, and shipped.
       </p>
 
       <div className="timeline">
@@ -69,51 +80,59 @@ export default function Experience() {
               item.current ? "is-current" : ""
             }`}
             key={item.role + item.company}
-            initial={{ opacity: 0, y: 40 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{
               opacity: 1,
               y: 0,
-              transition: { duration: 0.6, delay: idx * 0.1 },
+              transition: { duration: 0.4, delay: idx * 0.08 },
             }}
             viewport={{ once: true, margin: "-80px" }}
           >
-            <div className="timeline-marker" aria-hidden="true">
-              <span className="timeline-dot" />
+            <div className="timeline-gutter" aria-hidden="true">
+              <span className="timeline-index">
+                {String(idx + 1).padStart(2, "0")}
+              </span>
+              <span className="timeline-rule" />
             </div>
-            <div className="timeline-card">
-              <div className="timeline-card-header">
-                <div>
-                  <h3 className="timeline-role">{item.role}</h3>
-                  <p className="timeline-company">
-                    {item.company}
-                    <span className="timeline-location">
-                      {" "}
-                      &middot; {item.location}
-                    </span>
-                  </p>
-                </div>
+            <div className="panel timeline-card">
+              <div className="panel-bar timeline-card-bar">
+                <span className="timeline-path">
+                  ~/experience/{item.company.toLowerCase().replace(/[^a-z0-9]+/g, "-")}
+                </span>
                 <span
-                  className={`timeline-period ${
-                    item.current ? "current" : ""
+                  className={`tag timeline-period ${
+                    item.current ? "tag-accent" : ""
                   }`}
                 >
                   {item.period}
                 </span>
               </div>
-              <ul className="timeline-points">
-                {item.points.map((point, i) => (
-                  <li key={i}>{point}</li>
-                ))}
-              </ul>
-              {item.tags && (
-                <div className="timeline-tags">
-                  {item.tags.map((tag) => (
-                    <span key={tag} className="timeline-tag">
-                      {tag}
-                    </span>
+              <div className="timeline-card-body">
+                <h3 className="timeline-role">{item.role}</h3>
+                <p className="timeline-company">
+                  {item.company}
+                  <span className="timeline-location">
+                    {" "}
+                    &middot; {item.location}
+                  </span>
+                </p>
+                <ul className="timeline-points">
+                  {item.points.map((point, i) => (
+                    <li key={i}>
+                      <span className="timeline-arrow">&gt;</span> {point}
+                    </li>
                   ))}
-                </div>
-              )}
+                </ul>
+                {item.tags && (
+                  <div className="timeline-tags">
+                    {item.tags.map((tag) => (
+                      <span key={tag} className="tag">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </div>
             </div>
           </motion.div>
         ))}

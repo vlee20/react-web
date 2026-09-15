@@ -3,12 +3,12 @@ import "../styles/styles.css";
 import { useEffect, useState } from "react";
 
 const NAV_ITEMS = [
-  { id: "Intro", label: "Home" },
-  { id: "Experience", label: "Experience" },
-  { id: "Skills", label: "Skills" },
-  { id: "Certifications", label: "Certifications" },
-  { id: "Projects", label: "Projects" },
-  { id: "Contact", label: "Contact" },
+  { id: "Intro", label: "home", index: "00" },
+  { id: "Experience", label: "experience", index: "01" },
+  { id: "Skills", label: "skills", index: "02" },
+  { id: "Certifications", label: "certs", index: "03" },
+  { id: "Projects", label: "projects", index: "04" },
+  { id: "Contact", label: "contact", index: "05" },
 ];
 
 export default function Navbar() {
@@ -55,6 +55,7 @@ export default function Navbar() {
                 href={`#${item.id}`}
                 aria-current={activeId === item.id ? "page" : undefined}
               >
+                <span className="nav-link-index">{item.index}</span>
                 {item.label}
               </a>
             </li>

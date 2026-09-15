@@ -4,16 +4,11 @@ import { motion } from "motion/react";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import avatar from "../img/pp.JPG";
 
-const chips = [
-  { label: "Python", className: "chip-1" },
-  { label: "Django REST", className: "chip-2" },
-  { label: "GCP", className: "chip-3" },
-  { label: "Networking", className: "chip-4" },
-];
+const focusTags = ["Shopify", "Python", "Automation", "Excel/Sheets", "CCNA"];
 
 const roles = [
+  "E-commerce & Automation",
   "Software Engineer",
-  "IT Support Specialist",
   "CCNA Candidate",
 ];
 
@@ -53,39 +48,56 @@ function RotatingRole({ words }) {
 export default function Intro() {
   return (
     <section id="Intro" className="hero">
-      <div className="hero-bg" aria-hidden="true">
-        <span className="hero-blob hero-blob-a" />
-        <span className="hero-blob hero-blob-b" />
-        <span className="hero-grid" />
-      </div>
-
       <div className="hero-inner">
-        {/* Left: intro + bio */}
+        {/* Left: boot-sequence terminal */}
         <motion.div
           className="hero-copy"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0, transition: { duration: 0.8 } }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0, transition: { duration: 0.5 } }}
           viewport={{ once: true }}
         >
-          <span className="hero-badge">
-            <span className="hero-badge-dot" /> Available for new opportunities
-          </span>
-          <h1 className="hero-title">
-            Hi, I&rsquo;m <span className="hero-name">Vincent Lee</span>
-          </h1>
-          <p className="hero-role">
-            <RotatingRole words={roles} />
-          </p>
+          <div className="panel hero-terminal">
+            <div className="panel-bar">
+              <span className="panel-dot panel-dot-r" />
+              <span className="panel-dot panel-dot-y" />
+              <span className="panel-dot panel-dot-g" />
+              <span className="panel-title">vincent@lee:~$</span>
+            </div>
+            <div className="hero-terminal-body">
+              <p className="hero-line">
+                <span className="hero-prompt">$</span> whoami
+              </p>
+              <p className="hero-out hero-name">Vincent Lee</p>
+
+              <p className="hero-line">
+                <span className="hero-prompt">$</span> cat role.txt
+              </p>
+              <p className="hero-out hero-role">
+                <RotatingRole words={roles} />
+              </p>
+
+              <p className="hero-line">
+                <span className="hero-prompt">$</span> cat status.txt
+              </p>
+              <p className="hero-out">
+                <span className="hero-status-dot" />
+                [ONLINE] available for new opportunities
+              </p>
+            </div>
+          </div>
+
           <p className="hero-bio">
-            I bridge software engineering and IT operations &mdash; building
-            Python automation, cloud-integrated systems, and ETL pipelines,
-            while diagnosing hardware, network, and software issues for
-            real end users. I&rsquo;m currently pursuing the Cisco CCNA to
-            deepen my networking expertise.
+            I run e-commerce operations and build the automation behind
+            them &mdash; managing Shopify platforms, SKU-level product data,
+            and order/return tracking, while writing Python scripts and
+            cloud-integrated tooling that cut out manual work. I also bring
+            software engineering and IT support experience, and I&rsquo;m
+            currently pursuing the Cisco CCNA.
           </p>
+
           <div className="hero-actions">
             <a href="#Projects" className="btn btn-primary">
-              View My Work
+              [ View Work ]
             </a>
             <a
               href={process.env.PUBLIC_URL + "/resume.pdf"}
@@ -93,70 +105,55 @@ export default function Intro() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <i className="bi bi-file-earmark-arrow-down btn-icon" /> Resume
+              [ &darr; Resume ]
             </a>
           </div>
+
           <div className="hero-social">
-            <a
-              href="https://www.linkedin.com/in/vlee20"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-            >
-              <i className="bi bi-linkedin" />
-            </a>
             <a
               href="https://github.com/vlee20"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
             >
-              <i className="bi bi-github" />
+              [ <i className="bi bi-github" /> GH ]
+            </a>
+            <a
+              href="https://www.linkedin.com/in/vlee20"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              [ <i className="bi bi-linkedin" /> LI ]
             </a>
             <a href="#Contact" aria-label="Email">
-              <i className="bi bi-envelope-fill" />
+              [ <i className="bi bi-envelope-fill" /> MAIL ]
             </a>
-          </div>
-
-          <div className="hero-focus" aria-label="Focus areas">
-            <span className="hero-focus-item">
-              <i className="bi bi-braces" /> Software Engineering
-            </span>
-            <span className="hero-focus-sep" aria-hidden="true" />
-            <span className="hero-focus-item">
-              <i className="bi bi-headset" /> IT &amp; End-User Support
-            </span>
-            <span className="hero-focus-sep" aria-hidden="true" />
-            <span className="hero-focus-item">
-              <i className="bi bi-hdd-network" /> Networking &middot; CCNA in
-              progress
-            </span>
           </div>
         </motion.div>
 
-        {/* Right: portrait + floating chips */}
+        {/* Right: HUD-framed portrait */}
         <motion.div
           className="hero-visual"
-          initial={{ opacity: 0, scale: 0.92 }}
-          whileInView={{ opacity: 1, scale: 1, transition: { duration: 0.8 } }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0, transition: { duration: 0.5, delay: 0.1 } }}
           viewport={{ once: true }}
         >
-          <div className="hero-portrait">
-            <span className="hero-ring" aria-hidden="true" />
+          <div className="hero-frame">
+            <span className="hero-frame-corner tl" aria-hidden="true" />
+            <span className="hero-frame-corner tr" aria-hidden="true" />
+            <span className="hero-frame-corner bl" aria-hidden="true" />
+            <span className="hero-frame-corner br" aria-hidden="true" />
+            <div className="hero-frame-label">
+              <span className="hero-status-dot" /> cam_01 // profile.jpg
+            </div>
             <img src={avatar} alt="Vincent Lee" className="hero-avatar" />
-            {chips.map((chip, i) => (
-              <motion.span
-                key={chip.label}
-                className={`hero-chip ${chip.className}`}
-                animate={{ y: [0, -9, 0] }}
-                transition={{
-                  duration: 3.5 + i * 0.4,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                }}
-              >
-                {chip.label}
-              </motion.span>
+          </div>
+          <div className="hero-tags">
+            {focusTags.map((tag) => (
+              <span key={tag} className="tag">
+                {tag}
+              </span>
             ))}
           </div>
         </motion.div>

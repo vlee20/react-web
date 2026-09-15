@@ -1,4 +1,5 @@
 import "../styles/Projects.css";
+import "../styles/styles.css";
 import routefinder from "../img/route_finder.png";
 import mealpickr from "../img/mealpickr.png";
 import snake from "../img/snake.png";
@@ -8,7 +9,7 @@ import "bootstrap-icons/font/bootstrap-icons.css";
 
 const featured = {
   title: "Overstock FPL API",
-  label: "Production System",
+  label: "production_system",
   description:
     "Deployed and maintained a production server environment on GCP Linux VMs for a high-volume order and inventory system — full end-to-end ownership of network configuration, SSL certificates, DNS records, and web server setup.",
   infra:
@@ -19,6 +20,7 @@ const featured = {
 const projects = [
   {
     title: "Finance Tracker Dashboard",
+    path: "~/projects/finance-tracker",
     description:
       "Full-stack interactive dashboard that parses, stores, and visualizes financial data with cloud persistence — an intuitive, accessible UI with dynamic filters and a responsive layout across devices.",
     image: dashboard,
@@ -27,6 +29,7 @@ const projects = [
   },
   {
     title: "RouteFinder",
+    path: "~/projects/route-finder",
     description:
       "iOS app that plots running and biking routes between two points, with random distance ranges for when you can't decide where to go. Built on the MapKit API with all data stored locally.",
     image: routefinder,
@@ -35,6 +38,7 @@ const projects = [
   },
   {
     title: "MealPickr",
+    path: "~/projects/mealpickr",
     description:
       "Android app that ends the \"where do we eat\" debate by randomly picking a nearby restaurant from your location and distance range, with filters for cuisine, meal type, and open hours.",
     image: mealpickr,
@@ -43,6 +47,7 @@ const projects = [
   },
   {
     title: "Snake",
+    path: "~/projects/snake",
     description:
       "Classic Snake in Python and Pygame with object-oriented design — keyboard, mouse, and joystick controls, tunnels, a point system, and persistent high scores.",
     image: snake,
@@ -61,7 +66,7 @@ const apiLog = [
 export default function Projects() {
   return (
     <section id="Projects" className="projects-section">
-      <span className="section-eyebrow">Selected Work</span>
+      <span className="section-eyebrow">selected_work</span>
       <h1 className="section-heading">Projects</h1>
       <p className="section-sub">
         Production systems I&rsquo;ve shipped at work and things I&rsquo;ve
@@ -70,29 +75,28 @@ export default function Projects() {
 
       {/* Featured production project */}
       <motion.div
-        className="project-featured"
-        initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0, transition: { duration: 0.6 } }}
+        className="panel project-featured"
+        initial={{ opacity: 0, y: 16 }}
+        whileInView={{ opacity: 1, y: 0, transition: { duration: 0.4 } }}
         viewport={{ once: true, margin: "-80px" }}
       >
         <div className="project-featured-visual" aria-hidden="true">
-          <div className="api-log">
-            <div className="api-log-bar">
-              <span className="term-dot term-dot-r" />
-              <span className="term-dot term-dot-y" />
-              <span className="term-dot term-dot-g" />
-              <span className="api-log-title">gunicorn — access.log</span>
+          <div className="panel api-log">
+            <div className="panel-bar">
+              <span className="panel-dot panel-dot-r" />
+              <span className="panel-dot panel-dot-y" />
+              <span className="panel-dot panel-dot-g" />
+              <span className="panel-title">gunicorn &mdash; access.log</span>
             </div>
             <div className="api-log-body">
               {apiLog.map((line, i) => (
                 <motion.p
                   key={line.path}
                   className="api-log-line"
-                  initial={{ opacity: 0, x: -8 }}
+                  initial={{ opacity: 0 }}
                   whileInView={{
                     opacity: 1,
-                    x: 0,
-                    transition: { duration: 0.3, delay: 0.4 + i * 0.25 },
+                    transition: { duration: 0.25, delay: 0.3 + i * 0.18 },
                   }}
                   viewport={{ once: true }}
                 >
@@ -105,15 +109,15 @@ export default function Projects() {
           </div>
         </div>
         <div className="project-featured-content">
-          <span className="project-featured-label">
-            <i className="bi bi-stars" /> {featured.label}
+          <span className="tag tag-accent project-featured-label">
+            {featured.label}
           </span>
           <h3>{featured.title}</h3>
           <p>{featured.description}</p>
           <p>{featured.infra}</p>
           <div className="project-tags">
             {featured.tags.map((tag) => (
-              <span key={tag} className="project-tag">
+              <span key={tag} className="tag">
                 {tag}
               </span>
             ))}
@@ -124,19 +128,14 @@ export default function Projects() {
       <div className="projects-grid">
         {projects.map((project, idx) => (
           <motion.div
-            className="project-card"
+            className="panel project-card"
             key={project.title}
-            initial={{ opacity: 0, y: 40 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{
               opacity: 1,
               y: 0,
-              transition: { duration: 0.6, delay: idx * 0.1 },
+              transition: { duration: 0.4, delay: idx * 0.08 },
             }}
-            whileHover={{
-              scale: 1.03,
-              boxShadow: "0 8px 32px rgba(0,0,0,0.12)",
-            }}
-            whileTap={{ scale: 0.98 }}
             viewport={{ once: true, margin: "-60px" }}
           >
             {project.image ? (
@@ -148,13 +147,16 @@ export default function Projects() {
             ) : (
               <div className="project-placeholder" aria-hidden="true" />
             )}
+            <div className="panel-bar project-card-bar">
+              <span className="panel-title">{project.path}</span>
+            </div>
             <div className="project-content">
               <h3>{project.title}</h3>
               <p>{project.description}</p>
               {project.tags && (
                 <div className="project-tags">
                   {project.tags.map((tag) => (
-                    <span key={tag} className="project-tag">
+                    <span key={tag} className="tag">
                       {tag}
                     </span>
                   ))}
@@ -167,7 +169,7 @@ export default function Projects() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <i className="bi bi-github" /> View on GitHub
+                  <i className="bi bi-github" /> View on GitHub &rarr;
                 </a>
               )}
             </div>
