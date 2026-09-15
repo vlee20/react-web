@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/react-web/static/css/main.23c1d817.css",
-    "main.js": "/react-web/static/js/main.510f7fa6.js",
+    "main.css": "/react-web/static/css/main.12da8d2e.css",
+    "main.js": "/react-web/static/js/main.dc250269.js",
     "static/js/453.ed3810f9.chunk.js": "/react-web/static/js/453.ed3810f9.chunk.js",
     "static/media/pp.JPG": "/react-web/static/media/pp.f459b269f8680185e0b7.JPG",
     "static/media/mealpickr.png": "/react-web/static/media/mealpickr.7072ac437ec201120c48.png",
@@ -11,12 +11,12 @@
     "static/media/snake.png": "/react-web/static/media/snake.64a1993d83e10e4f5885.png",
     "static/media/finance-dashboard.png": "/react-web/static/media/finance-dashboard.0b43cccce0f1f1ec853e.png",
     "index.html": "/react-web/index.html",
-    "main.23c1d817.css.map": "/react-web/static/css/main.23c1d817.css.map",
-    "main.510f7fa6.js.map": "/react-web/static/js/main.510f7fa6.js.map",
+    "main.12da8d2e.css.map": "/react-web/static/css/main.12da8d2e.css.map",
+    "main.dc250269.js.map": "/react-web/static/js/main.dc250269.js.map",
     "453.ed3810f9.chunk.js.map": "/react-web/static/js/453.ed3810f9.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.23c1d817.css",
-    "static/js/main.510f7fa6.js"
+    "static/css/main.12da8d2e.css",
+    "static/js/main.dc250269.js"
   ]
 }
