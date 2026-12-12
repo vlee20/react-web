@@ -11,7 +11,6 @@ import Intro from "./pages/Intro";
 import Experience from "./pages/Experience";
 import Contact from "./pages/Contact";
 import Skills from "./pages/Skills";
-import Certifications from "./pages/Certifications";
 import Footer from "./pages/Footer";
 import Projects from "./pages/Projects";
 
@@ -46,7 +45,6 @@ root.render(
       <Intro />
       <Experience />
       <Skills />
-      <Certifications />
       <Projects />
       <Contact />
       <Footer />

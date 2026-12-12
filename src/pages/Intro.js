@@ -4,12 +4,12 @@ import { motion } from "motion/react";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import avatar from "../img/pp.JPG";
 
-const focusTags = ["Shopify", "Python", "Automation", "Excel/Sheets", "CCNA"];
+const focusTags = ["Shopify", "Python", "Automation", "Excel/Sheets", "IT Support"];
 
 const roles = [
   "E-commerce & Automation",
   "Software Engineer",
-  "CCNA Candidate",
+  "IT Support Specialist",
 ];
 
 const metaRows = [
@@ -93,8 +93,7 @@ export default function Intro() {
             managing Shopify platforms, SKU-level product data, and
             order/return tracking, while writing Python scripts and
             cloud-integrated tooling that cut out manual work. I also bring
-            software engineering and IT support experience, and I&rsquo;m
-            currently pursuing the Cisco CCNA.
+            software engineering and IT support experience across the stack.
           </p>
 
           <div className="hero-actions">

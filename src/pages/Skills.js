@@ -26,7 +26,6 @@ const skillGroups = [
   },
   {
     title: "Networking",
-    badge: "CCNA in progress",
     items: ["DNS", "SSL/TLS", "TCP/IP", "Server Configuration", "Nginx"],
   },
   {

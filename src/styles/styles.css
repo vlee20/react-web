@@ -151,7 +151,7 @@ p {
 }
 
 /* ---------- Shared editorial-card component ----------
-   Reused by Experience, Skills, Certifications, Projects, Contact —
+   Reused by Experience, Skills, Projects, Contact —
    a flat white card with a thin kicker row, no shadows/glow. */
 .panel {
   background: var(--surface);
