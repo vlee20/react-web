@@ -1,8 +1,6 @@
 import "../styles/Projects.css";
 import "../styles/styles.css";
-import routefinder from "../img/route_finder.png";
 import mealpickr from "../img/mealpickr.png";
-import snake from "../img/snake.png";
 import dashboard from "../img/finance-dashboard.png";
 import { motion } from "motion/react";
 import "bootstrap-icons/font/bootstrap-icons.css";
@@ -24,6 +22,35 @@ const featured = {
 
 const projects = [
   {
+    title: "Newgrange Memorial",
+    description:
+      "Production web app that digitizes cemeteries — replacing the manual process of tracing plots over drone imagery in QGIS. Co-built with two partners and live in production: staff manage multiple cemeteries with search, spreadsheet import, and full audit trails, while a Leaflet-based Plot Mapper calibrates aerial photos to lay out burial plots. Claude-powered intake reads scanned records and headstone photos to pull names and dates and suggest the matching plot — all on Supabase with database-level row security and the API key kept server-side.",
+    link: "https://newgrangememorial.com",
+    linkLabel: "Visit Site",
+    linkIcon: "bi-box-arrow-up-right",
+    tags: [
+      "JavaScript",
+      "Leaflet",
+      "Supabase",
+      "PostgreSQL",
+      "Claude API",
+      "Cloudflare",
+    ],
+  },
+  {
+    title: "Self-Hosted Homelab",
+    description:
+      "A headless Lenovo ThinkCentre running Ubuntu Server, managed over SSH, where every service is its own Docker Compose stack — reachable only over a private Tailscale network with nothing exposed to the internet. Runs a custom Homepage dashboard with live stats (Glances/Netdata), Portainer, Datasette, and a self-hosted 11-container ERPNext stack. Includes an in-progress Shopify → ERPNext integration: a ~800-line Python/FastAPI service that verifies webhook HMAC signatures, dedupes orders, and creates Sales Orders through ERPNext's REST API, covered by 27 pytest tests.",
+    tags: [
+      "Ubuntu Server",
+      "Docker",
+      "Tailscale",
+      "ERPNext",
+      "Python / FastAPI",
+      "Self-Hosting",
+    ],
+  },
+  {
     title: "Finance Tracker Dashboard",
     description:
       "Full-stack interactive dashboard that parses, stores, and visualizes financial data with cloud persistence — an intuitive, accessible UI with dynamic filters and a responsive layout across devices.",
@@ -32,28 +59,12 @@ const projects = [
     tags: ["React", "Vite", "Firebase", "Tailwind CSS", "Radix UI"],
   },
   {
-    title: "RouteFinder",
-    description:
-      "iOS app that plots running and biking routes between two points, with random distance ranges for when you can't decide where to go. Built on the MapKit API with all data stored locally.",
-    image: routefinder,
-    link: "https://github.com/vlee20/route_finder-master",
-    tags: ["iOS", "MapKit", "Local Storage"],
-  },
-  {
     title: "MealPickr",
     description:
       "Android app that ends the \"where do we eat\" debate by randomly picking a nearby restaurant from your location and distance range, with filters for cuisine, meal type, and open hours.",
     image: mealpickr,
     link: "https://github.com/CSUF-CPSC411-2021F/group-project-team-hypervisor",
     tags: ["Android", "Geolocation", "Filters"],
-  },
-  {
-    title: "Snake",
-    description:
-      "Classic Snake in Python and Pygame with object-oriented design — keyboard, mouse, and joystick controls, tunnels, a point system, and persistent high scores.",
-    image: snake,
-    link: "https://github.com/vlee20/snake_game",
-    tags: ["Python", "Pygame", "OOP"],
   },
 ];
 
@@ -143,7 +154,8 @@ export default function Projects() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <i className="bi bi-github" /> View on GitHub &rarr;
+                  <i className={`bi ${project.linkIcon || "bi-github"}`} />{" "}
+                  {project.linkLabel || "View on GitHub"} &rarr;
                 </a>
               )}
             </div>
