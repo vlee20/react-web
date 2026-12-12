@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/react-web/static/css/main.f8913e60.css",
-    "main.js": "/react-web/static/js/main.28d03e65.js",
+    "main.js": "/react-web/static/js/main.ad45909b.js",
     "static/js/453.ed3810f9.chunk.js": "/react-web/static/js/453.ed3810f9.chunk.js",
     "static/media/pp.JPG": "/react-web/static/media/pp.f459b269f8680185e0b7.JPG",
     "static/media/mealpickr.png": "/react-web/static/media/mealpickr.7072ac437ec201120c48.png",
@@ -10,11 +10,11 @@
     "static/media/finance-dashboard.png": "/react-web/static/media/finance-dashboard.0b43cccce0f1f1ec853e.png",
     "index.html": "/react-web/index.html",
     "main.f8913e60.css.map": "/react-web/static/css/main.f8913e60.css.map",
-    "main.28d03e65.js.map": "/react-web/static/js/main.28d03e65.js.map",
+    "main.ad45909b.js.map": "/react-web/static/js/main.ad45909b.js.map",
     "453.ed3810f9.chunk.js.map": "/react-web/static/js/453.ed3810f9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f8913e60.css",
-    "static/js/main.28d03e65.js"
+    "static/js/main.ad45909b.js"
   ]
 }
