@@ -44,19 +44,6 @@
   align-items: flex-start;
 }
 
-.hero-role-badge {
-  display: inline-flex;
-  align-items: center;
-  min-height: 1.4em;
-  background: var(--accent);
-  color: #fff;
-  font-weight: 600;
-  font-size: 1rem;
-  padding: 9px 16px;
-  border-radius: var(--radius-sm);
-  margin-bottom: 22px;
-}
-
 .hero-bio {
   font-size: 1.02rem;
   color: var(--text);
@@ -192,32 +179,6 @@
   border: 2px solid var(--heading);
   border-radius: var(--radius);
   overflow: hidden;
-}
-
-.hero-badge-dot {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: var(--accent-2);
-  color: #fff;
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  padding: 6px 11px;
-  border-radius: 999px;
-}
-
-.hero-badge-dot::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #fff;
 }
 
 .hero-avatar {

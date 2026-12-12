@@ -1,50 +1,15 @@
 import "../styles/Intro.css";
-import { useEffect, useState } from "react";
 import { motion } from "motion/react";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import avatar from "../img/pp.JPG";
 
 const focusTags = ["Shopify", "Python", "Automation", "Excel/Sheets", "IT Support"];
 
-const roles = [
-  "E-commerce & Automation",
-  "Software Engineer",
-  "IT Support Specialist",
-];
-
 const metaRows = [
   { label: "Status", value: "Available for hire" },
   { label: "Based", value: "Los Angeles, CA" },
   { label: "Focus", value: "E-commerce & Automation" },
 ];
-
-function RotatingRole({ words }) {
-  const [wordIdx, setWordIdx] = useState(0);
-  const [text, setText] = useState("");
-  const [deleting, setDeleting] = useState(false);
-
-  useEffect(() => {
-    const word = words[wordIdx];
-    let delay = deleting ? 35 : 70;
-    if (!deleting && text === word) delay = 2200;
-    if (deleting && text === "") delay = 350;
-
-    const timeout = setTimeout(() => {
-      if (!deleting && text === word) {
-        setDeleting(true);
-      } else if (deleting && text === "") {
-        setDeleting(false);
-        setWordIdx((wordIdx + 1) % words.length);
-      } else {
-        setText(word.slice(0, text.length + (deleting ? -1 : 1)));
-      }
-    }, delay);
-
-    return () => clearTimeout(timeout);
-  }, [text, deleting, wordIdx, words]);
-
-  return <span className="hero-role-type">{text}</span>;
-}
 
 export default function Intro() {
   return (
@@ -83,10 +48,6 @@ export default function Intro() {
           }}
           viewport={{ once: true }}
         >
-          <span className="hero-role-badge">
-            <RotatingRole words={roles} />
-          </span>
-
           <p className="hero-bio">
             <span className="hero-dropcap">I</span> run e-commerce
             operations and build the automation behind them &mdash;
@@ -153,7 +114,6 @@ export default function Intro() {
           viewport={{ once: true }}
         >
           <div className="hero-frame">
-            <span className="hero-badge-dot">Available</span>
             <img src={avatar} alt="Vincent Lee" className="hero-avatar" />
           </div>
           <p className="hero-caption">Vincent Lee &middot; Los Angeles, CA</p>
