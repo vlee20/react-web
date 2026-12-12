@@ -3,12 +3,12 @@ import { motion } from "motion/react";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import avatar from "../img/pp.JPG";
 
-const focusTags = ["Shopify", "Python", "Automation", "Excel/Sheets", "IT Support"];
+const focusTags = ["Python", "Automation", "ERPNext", "Motion Capture", "Shopify"];
 
 const metaRows = [
-  { label: "Status", value: "Available for hire" },
+  { label: "Status", value: "Open to opportunities" },
   { label: "Based", value: "Los Angeles, CA" },
-  { label: "Focus", value: "E-commerce & Automation" },
+  { label: "Focus", value: "Automation, ERP & Robotics" },
 ];
 
 export default function Intro() {
@@ -49,12 +49,14 @@ export default function Intro() {
           viewport={{ once: true }}
         >
           <p className="hero-bio">
-            <span className="hero-dropcap">I</span> run e-commerce
-            operations and build the automation behind them &mdash;
-            managing Shopify platforms, SKU-level product data, and
-            order/return tracking, while writing Python scripts and
-            cloud-integrated tooling that cut out manual work. I also bring
-            software engineering and IT support experience across the stack.
+            <span className="hero-dropcap">I</span> work at the intersection
+            of automation, data, and systems. Right now I operate and
+            troubleshoot motion-capture equipment that collects training data
+            for Tesla&rsquo;s Optimus robot, and on my own time I build
+            automation tooling &mdash; from Python scripts to a self-hosted
+            ERPNext stack with a Shopify integration. I also bring e-commerce
+            operations, software engineering, and IT support experience across
+            the stack.
           </p>
 
           <div className="hero-actions">

@@ -4,11 +4,29 @@ import { motion } from "motion/react";
 
 const timeline = [
   {
+    role: "Data Collection Operator (SI Engineer)",
+    company: "Tesla",
+    location: "Los Angeles, CA",
+    period: "Nov 2025 – Present",
+    current: true,
+    points: [
+      "Operate motion-capture equipment and wiring to collect movement data for Tesla's Optimus humanoid robot program.",
+      "Troubleshoot capture hardware and wiring issues to keep data-collection sessions running reliably.",
+    ],
+    tags: [
+      "Motion Capture",
+      "Data Collection",
+      "Optimus Program",
+      "Hardware Troubleshooting",
+      "Robotics",
+    ],
+  },
+  {
     role: "E-commerce & Automation Assistant",
     company: "Aurora World",
     location: "Pico Rivera, CA",
-    period: "Aug 2025 – Present",
-    current: true,
+    period: "Aug 2025 – Nov 2025",
+    current: false,
     points: [
       "Developed Python automation scripts to parse PDF documents and populate return-form data, eliminating manual entry errors and improving processing efficiency.",
       "Managed day-to-day Shopify platform operations — order processing, product listing maintenance, inventory updates, and platform compliance across multiple sales channels.",
