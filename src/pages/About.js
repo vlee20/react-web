@@ -38,9 +38,9 @@ export default function About() {
           <p>
             Having led integration and automation projects, I understand the
             nuances of managing data flow, API development, and seamless system
-            migrations. My full-stack development experience—ranging from
+            migrations. My full-stack development experience, ranging from
             front-end technologies like Bootstrap, JavaScript, and jQuery to
-            back-end connections with MSSQL and TSQL—positions me well to work
+            back-end connections with MSSQL and TSQL, positions me well to work
             on both customer-facing user interfaces and backend integrations.
           </p>
         </div>

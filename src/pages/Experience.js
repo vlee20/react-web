@@ -7,7 +7,7 @@ const timeline = [
     role: "Data Collection Operator (SI Engineer)",
     company: "Tesla",
     location: "Los Angeles, CA",
-    period: "Nov 2025 – Present",
+    period: "Nov 2025 - Present",
     current: true,
     points: [
       "Operate motion-capture equipment and wiring to collect movement data for Tesla's Optimus humanoid robot program.",
@@ -25,11 +25,11 @@ const timeline = [
     role: "E-commerce & Automation Assistant",
     company: "Aurora World",
     location: "Pico Rivera, CA",
-    period: "Aug 2025 – Nov 2025",
+    period: "Aug 2025 - Nov 2025",
     current: false,
     points: [
       "Developed Python automation scripts to parse PDF documents and populate return-form data, eliminating manual entry errors and improving processing efficiency.",
-      "Managed day-to-day Shopify platform operations — order processing, product listing maintenance, inventory updates, and platform compliance across multiple sales channels.",
+      "Managed day-to-day Shopify platform operations: order processing, product listing maintenance, inventory updates, and platform compliance across multiple sales channels.",
       "Maintained accurate SKU-level product data (titles, descriptions, pricing, variants, inventory levels), reviewing listings regularly to keep content correct and current.",
       "Tracked order and return data in Excel and Google Sheets, flagging discrepancies and escalating listing, inventory, and checkout issues across integrated platforms until fully resolved.",
       "Assisted with promotional setups, discount processing, and seasonal order surges, coordinating with internal teams for accurate, timely fulfillment.",
@@ -48,7 +48,7 @@ const timeline = [
     role: "Software Engineer",
     company: "Furniture of America E-commerce",
     location: "City of Industry, CA",
-    period: "Oct 2022 – Apr 2024",
+    period: "Oct 2022 - Apr 2024",
     current: false,
     points: [
       "Provided Level 1 and Level 2 IT support for internal staff, diagnosing and resolving hardware malfunctions, networking issues, software errors, and OS/application configuration problems.",

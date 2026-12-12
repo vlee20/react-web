@@ -9,7 +9,7 @@ const featured = {
   title: "Overstock FPL API",
   label: "Production System",
   description:
-    "Deployed and maintained a production server environment on GCP Linux VMs for a high-volume order and inventory system — full end-to-end ownership of network configuration, SSL certificates, DNS records, and web server setup.",
+    "Deployed and maintained a production server environment on GCP Linux VMs for a high-volume order and inventory system, with full end-to-end ownership of network configuration, SSL certificates, DNS records, and web server setup.",
   infra:
     "Designed relational SQL schemas and backend validation scripts, then authored the architecture overviews, API references, and SOPs the team still runs on.",
   tags: ["Python", "Django", "MySQL", "GCP", "Nginx", "Linux"],
@@ -24,7 +24,7 @@ const projects = [
   {
     title: "Newgrange Memorial",
     description:
-      "Production web app that digitizes cemeteries — replacing the manual process of tracing plots over drone imagery in QGIS. Co-built with two partners and live in production: staff manage multiple cemeteries with search, spreadsheet import, and full audit trails, while a Leaflet-based Plot Mapper calibrates aerial photos to lay out burial plots. Claude-powered intake reads scanned records and headstone photos to pull names and dates and suggest the matching plot — all on Supabase with database-level row security and the API key kept server-side.",
+      "Production web app that digitizes cemeteries, replacing the manual process of tracing plots over drone imagery in QGIS. Co-built with two partners and live in production: staff manage multiple cemeteries with search, spreadsheet import, and full audit trails, while a Leaflet-based Plot Mapper calibrates aerial photos to lay out burial plots. Claude-powered intake reads scanned records and headstone photos to pull names and dates and suggest the matching plot, all on Supabase with database-level row security and the API key kept server-side.",
     link: "https://newgrangememorial.com",
     linkLabel: "Visit Site",
     linkIcon: "bi-box-arrow-up-right",
@@ -40,7 +40,7 @@ const projects = [
   {
     title: "Self-Hosted Homelab",
     description:
-      "A headless Lenovo ThinkCentre running Ubuntu Server, managed over SSH, where every service is its own Docker Compose stack — reachable only over a private Tailscale network with nothing exposed to the internet. Runs a custom Homepage dashboard with live stats (Glances/Netdata), Portainer, Datasette, and a self-hosted 11-container ERPNext stack. Includes an in-progress Shopify → ERPNext integration: a ~800-line Python/FastAPI service that verifies webhook HMAC signatures, dedupes orders, and creates Sales Orders through ERPNext's REST API, covered by 27 pytest tests.",
+      "A headless Lenovo ThinkCentre running Ubuntu Server, managed over SSH, where every service is its own Docker Compose stack, reachable only over a private Tailscale network with nothing exposed to the internet. Runs a custom Homepage dashboard with live stats (Glances/Netdata), Portainer, Datasette, and a self-hosted 11-container ERPNext stack. Includes an in-progress Shopify to ERPNext integration: an 800-line Python/FastAPI service that verifies webhook HMAC signatures, dedupes orders, and creates Sales Orders through ERPNext's REST API, covered by 27 pytest tests.",
     tags: [
       "Ubuntu Server",
       "Docker",
@@ -53,7 +53,7 @@ const projects = [
   {
     title: "Finance Tracker Dashboard",
     description:
-      "Full-stack interactive dashboard that parses, stores, and visualizes financial data with cloud persistence — an intuitive, accessible UI with dynamic filters and a responsive layout across devices.",
+      "Full-stack interactive dashboard that parses, stores, and visualizes financial data with cloud persistence, in an intuitive, accessible UI with dynamic filters and a responsive layout across devices.",
     image: dashboard,
     link: "https://github.com/vlee20/dashboard",
     tags: ["React", "Vite", "Firebase", "Tailwind CSS", "Radix UI"],

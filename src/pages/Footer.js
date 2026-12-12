@@ -24,8 +24,8 @@ export default function Footer() {
         </a>
       </div>
       <div className="center-horizontal footer-line">
-        &copy; 2026 Vincent Lee &mdash; Built with React, deployed via
-        GitHub Actions
+        &copy; 2026 Vincent Lee. Built with React, deployed via GitHub
+        Actions
       </div>
     </footer>
   );

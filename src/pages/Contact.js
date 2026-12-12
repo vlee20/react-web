@@ -8,7 +8,7 @@ export default function Contact() {
       <span className="section-eyebrow">Get In Touch</span>
       <h1 className="section-heading">Contact</h1>
       <p className="section-sub">
-        Let&rsquo;s connect &mdash; I&rsquo;m always open to new
+        Let&rsquo;s connect. I&rsquo;m always open to new
         opportunities.
       </p>
 

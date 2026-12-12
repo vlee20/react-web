@@ -53,7 +53,7 @@ export default function Intro() {
             of automation, data, and systems. Right now I operate and
             troubleshoot motion-capture equipment that collects training data
             for Tesla&rsquo;s Optimus robot, and on my own time I build
-            automation tooling &mdash; from Python scripts to a self-hosted
+            automation tooling, from Python scripts to a self-hosted
             ERPNext stack with a Shopify integration. I also bring e-commerce
             operations, software engineering, and IT support experience across
             the stack.

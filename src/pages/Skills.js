@@ -67,7 +67,7 @@ export default function Skills() {
       <span className="section-eyebrow">Toolbox</span>
       <h1 className="section-heading">Skills</h1>
       <p className="section-sub">
-        The platforms, languages, and protocols I work with &mdash; from
+        The platforms, languages, and protocols I work with, from
         storefront operations to the network layer.
       </p>
       <div className="skills-grid">
