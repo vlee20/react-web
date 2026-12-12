@@ -1,22 +1,20 @@
 {
   "files": {
     "main.css": "/react-web/static/css/main.d9f3200f.css",
-    "main.js": "/react-web/static/js/main.272e14a0.js",
+    "main.js": "/react-web/static/js/main.947bd1ee.js",
     "static/js/453.ed3810f9.chunk.js": "/react-web/static/js/453.ed3810f9.chunk.js",
     "static/media/pp.JPG": "/react-web/static/media/pp.f459b269f8680185e0b7.JPG",
     "static/media/mealpickr.png": "/react-web/static/media/mealpickr.7072ac437ec201120c48.png",
-    "static/media/route_finder.png": "/react-web/static/media/route_finder.285f7c03f0c47975b2c7.png",
     "static/media/bootstrap-icons.woff?": "/react-web/static/media/bootstrap-icons.39795c0b4513de014cf8.woff",
     "static/media/bootstrap-icons.woff2?": "/react-web/static/media/bootstrap-icons.b7bcc075b395c14ce8c2.woff2",
-    "static/media/snake.png": "/react-web/static/media/snake.64a1993d83e10e4f5885.png",
     "static/media/finance-dashboard.png": "/react-web/static/media/finance-dashboard.0b43cccce0f1f1ec853e.png",
     "index.html": "/react-web/index.html",
     "main.d9f3200f.css.map": "/react-web/static/css/main.d9f3200f.css.map",
-    "main.272e14a0.js.map": "/react-web/static/js/main.272e14a0.js.map",
+    "main.947bd1ee.js.map": "/react-web/static/js/main.947bd1ee.js.map",
     "453.ed3810f9.chunk.js.map": "/react-web/static/js/453.ed3810f9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.d9f3200f.css",
-    "static/js/main.272e14a0.js"
+    "static/js/main.947bd1ee.js"
   ]
 }
