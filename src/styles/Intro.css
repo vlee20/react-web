@@ -1,19 +1,163 @@
 .hero {
   position: relative;
   padding: 56px 24px 72px;
+  overflow: hidden;
+  background: linear-gradient(
+    180deg,
+    #7fd0e6 0%,
+    #a9e4ea 34%,
+    #d4f0ec 56%,
+    var(--bg) 78%
+  );
 }
 
+/* ---------- City pop scene (CSS only) ---------- */
+.hero-scene {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hero-sun {
+  position: absolute;
+  top: 40px;
+  right: 9%;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 42%,
+    #fff6d0,
+    var(--sun) 54%,
+    var(--sun-deep) 100%
+  );
+  box-shadow: 0 0 0 10px rgba(255, 212, 94, 0.18),
+    0 0 70px rgba(255, 179, 71, 0.5);
+}
+
+.hero-cloud {
+  position: absolute;
+  background: #ffffff;
+  border-radius: 999px;
+  opacity: 0.85;
+  filter: blur(0.3px);
+  box-shadow: 0 10px 24px rgba(14, 43, 51, 0.06);
+}
+
+.hero-cloud::before,
+.hero-cloud::after {
+  content: "";
+  position: absolute;
+  background: #ffffff;
+  border-radius: 50%;
+}
+
+.hero-cloud-1 {
+  top: 72px;
+  left: 8%;
+  width: 120px;
+  height: 26px;
+}
+.hero-cloud-1::before {
+  width: 46px;
+  height: 46px;
+  top: -22px;
+  left: 20px;
+}
+.hero-cloud-1::after {
+  width: 34px;
+  height: 34px;
+  top: -14px;
+  left: 62px;
+}
+
+.hero-cloud-2 {
+  top: 150px;
+  right: 26%;
+  width: 90px;
+  height: 20px;
+  opacity: 0.7;
+}
+.hero-cloud-2::before {
+  width: 36px;
+  height: 36px;
+  top: -18px;
+  left: 16px;
+}
+.hero-cloud-2::after {
+  width: 26px;
+  height: 26px;
+  top: -11px;
+  left: 48px;
+}
+
+.hero-cloud-3 {
+  top: 36px;
+  left: 42%;
+  width: 70px;
+  height: 16px;
+  opacity: 0.6;
+}
+.hero-cloud-3::before {
+  width: 28px;
+  height: 28px;
+  top: -14px;
+  left: 12px;
+}
+.hero-cloud-3::after {
+  width: 20px;
+  height: 20px;
+  top: -9px;
+  left: 38px;
+}
+
+.hero-palm {
+  position: absolute;
+  bottom: 0;
+  width: 190px;
+  height: 230px;
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: contain;
+  opacity: 0.16;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 260'%3E%3Cpath d='M108 260c-6-60-10-110 2-168l10 2c-10 56-6 106-2 166z' fill='%230e2b33'/%3E%3Cg fill='%230e2b33'%3E%3Cpath d='M116 92C88 62 54 48 18 52c34-4 66 10 96 34z'/%3E%3Cpath d='M116 92C96 54 72 28 40 14c30 20 54 48 80 76z'/%3E%3Cpath d='M116 92c2-40 16-72 44-92-20 26-32 58-36 94z'/%3E%3Cpath d='M116 92c30-30 66-44 102-40-34 0-66 16-94 44z'/%3E%3Cpath d='M116 92c34-10 70 0 98 24-30-14-62-18-92-10z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.hero-palm-l {
+  left: -18px;
+  transform: scaleX(-1);
+}
+
+.hero-palm-r {
+  right: -10px;
+}
+
+/* ---------- Masthead ---------- */
 .hero-masthead {
+  position: relative;
+  z-index: 1;
   max-width: var(--maxw);
   margin: 0 auto;
   padding-bottom: 28px;
   border-bottom: 2px solid var(--heading);
 }
 
+.hero-kana {
+  display: inline-block;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 3px;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
 .hero-kicker {
   margin: 0 0 6px;
   font-size: 0.95rem;
-  color: var(--muted);
+  color: var(--text);
   font-style: italic;
 }
 
@@ -28,6 +172,8 @@
 }
 
 .hero-inner {
+  position: relative;
+  z-index: 1;
   max-width: var(--maxw);
   margin: 0 auto;
   padding-top: 40px;
@@ -176,9 +322,10 @@
   position: relative;
   width: 100%;
   max-width: 340px;
-  border: 2px solid var(--heading);
+  border: 3px solid #fff;
   border-radius: var(--radius);
   overflow: hidden;
+  box-shadow: var(--shadow), 0 0 0 1px var(--border-strong);
 }
 
 .hero-avatar {

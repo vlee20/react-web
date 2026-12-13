@@ -1,38 +1,49 @@
 /* ============================================================
-   Design tokens — Japanese city-boy magazine (Popeye-inspired)
+   Design tokens — Japanese city pop, bright resort daytime
+   (Hiroshi Nagai inspired): aqua skies, coral-pink, sun yellow
    ============================================================ */
 :root {
-  /* Paper surfaces */
-  --bg: #f5f1e4;
+  /* Surfaces — sky-washed paper */
+  --bg: #e6f3f1;
   --bg-alt: #ffffff;
   --surface: #ffffff;
-  --border: #ddd6c2;
-  --border-strong: #c7bea3;
+  --border: #cde6e2;
+  --border-strong: #a4d2cc;
 
-  /* Ink */
-  --heading: #1c1a14;
-  --text: #3a362c;
-  --muted: #857c68;
+  /* Ink — deep teal navy */
+  --heading: #0e2b33;
+  --text: #2e4a51;
+  --muted: #6f8d92;
 
-  /* Accent — stamp red (primary) + moss green (secondary) */
-  --accent: #c8402c;
-  --accent-hover: #a9331f;
-  --accent-soft: rgba(200, 64, 44, 0.09);
-  --accent-ring: rgba(200, 64, 44, 0.24);
+  /* Accent — city pop coral-pink (primary) + aqua cyan (secondary) */
+  --accent: #d23b66;
+  --accent-hover: #b52f55;
+  --accent-soft: rgba(210, 59, 102, 0.1);
+  --accent-ring: rgba(210, 59, 102, 0.26);
 
-  --accent-2: #4f7a4a;
-  --accent-2-soft: rgba(79, 122, 74, 0.1);
-  --accent-2-ring: rgba(79, 122, 74, 0.26);
+  --accent-2: #0ea9c6;
+  --accent-2-soft: rgba(14, 169, 198, 0.12);
+  --accent-2-ring: rgba(14, 169, 198, 0.3);
+
+  /* City pop scene palette (hero sky / sun) */
+  --sun: #ffd45e;
+  --sun-deep: #ffb347;
+  --sky-top: #6fcbe4;
+  --sky-mid: #a9e4ea;
 
   /* Ink surface (footer / contrast blocks) */
-  --ink: #1c1a14;
-  --ink-soft: #2b2820;
+  --ink: #0e2b33;
+  --ink-soft: #163b44;
 
-  /* Geometry — soft, not sharp; no glow/shadow */
-  --radius-lg: 14px;
-  --radius: 8px;
-  --radius-sm: 5px;
+  /* Geometry */
+  --radius-lg: 16px;
+  --radius: 10px;
+  --radius-sm: 6px;
   --maxw: 1120px;
+
+  /* Soft city-pop lift */
+  --shadow-sm: 0 2px 10px rgba(14, 43, 51, 0.06);
+  --shadow: 0 14px 34px rgba(14, 43, 51, 0.12);
 
   /* Type */
   --display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", sans-serif;
