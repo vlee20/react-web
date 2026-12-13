@@ -14,16 +14,8 @@ const metaRows = [
 export default function Intro() {
   return (
     <section id="Intro" className="hero">
-      <div className="hero-scene" aria-hidden="true">
-        <span className="hero-sun" />
-        <span className="hero-cloud hero-cloud-1" />
-        <span className="hero-cloud hero-cloud-2" />
-        <span className="hero-cloud hero-cloud-3" />
-        <span className="hero-palm hero-palm-l" />
-        <span className="hero-palm hero-palm-r" />
-      </div>
-
       <div className="hero-masthead">
+        <span className="hero-banner-tag" aria-hidden="true">日本 · JAPAN</span>
         <span className="hero-kana" aria-hidden="true">
           ヴィンセント・リー
         </span>
@@ -47,6 +39,7 @@ export default function Intro() {
         >
           Vincent Lee
         </motion.h1>
+        <span className="hero-photo-credit">Photographed in Japan</span>
       </div>
 
       <div className="hero-inner">

@@ -1,7 +1,14 @@
 footer {
-  background: var(--ink);
-  color: #c9c4b3;
-  padding: 36px 24px 30px;
+  background-image: linear-gradient(
+      rgba(14, 43, 51, 0.86),
+      rgba(14, 43, 51, 0.93)
+    ),
+    url("../img/jp-city.jpg");
+  background-size: cover;
+  background-position: center 60%;
+  background-repeat: no-repeat;
+  color: #d3e3e2;
+  padding: 44px 24px 34px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -19,8 +26,8 @@ footer {
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  border: 1.5px solid #46422f;
-  color: #c9c4b3;
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  color: #eaf4f3;
   font-size: 1.1rem;
   transition: color 0.15s ease, border-color 0.15s ease,
     background 0.15s ease;
@@ -34,5 +41,5 @@ footer {
 
 .footer-line {
   font-size: 0.8rem;
-  color: #8a8471;
+  color: rgba(234, 244, 243, 0.72);
 }
