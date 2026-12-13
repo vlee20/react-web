@@ -1,20 +1,22 @@
 {
   "files": {
-    "main.css": "/react-web/static/css/main.d6bd9d29.css",
-    "main.js": "/react-web/static/js/main.96c4f3b8.js",
+    "main.css": "/react-web/static/css/main.b120b4ec.css",
+    "main.js": "/react-web/static/js/main.ba58e05d.js",
     "static/js/453.ed3810f9.chunk.js": "/react-web/static/js/453.ed3810f9.chunk.js",
     "static/media/pp.JPG": "/react-web/static/media/pp.f459b269f8680185e0b7.JPG",
     "static/media/mealpickr.png": "/react-web/static/media/mealpickr.7072ac437ec201120c48.png",
+    "static/media/jp-city.jpg": "/react-web/static/media/jp-city.a112277e47bc95dba54c.jpg",
+    "static/media/jp-harbor.jpg": "/react-web/static/media/jp-harbor.8dfc714c5db5ee1f3f0a.jpg",
     "static/media/bootstrap-icons.woff?": "/react-web/static/media/bootstrap-icons.39795c0b4513de014cf8.woff",
     "static/media/bootstrap-icons.woff2?": "/react-web/static/media/bootstrap-icons.b7bcc075b395c14ce8c2.woff2",
     "static/media/finance-dashboard.png": "/react-web/static/media/finance-dashboard.0b43cccce0f1f1ec853e.png",
     "index.html": "/react-web/index.html",
-    "main.d6bd9d29.css.map": "/react-web/static/css/main.d6bd9d29.css.map",
-    "main.96c4f3b8.js.map": "/react-web/static/js/main.96c4f3b8.js.map",
+    "main.b120b4ec.css.map": "/react-web/static/css/main.b120b4ec.css.map",
+    "main.ba58e05d.js.map": "/react-web/static/js/main.ba58e05d.js.map",
     "453.ed3810f9.chunk.js.map": "/react-web/static/js/453.ed3810f9.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.d6bd9d29.css",
-    "static/js/main.96c4f3b8.js"
+    "static/css/main.b120b4ec.css",
+    "static/js/main.ba58e05d.js"
   ]
 }
