@@ -2,6 +2,14 @@ import "../styles/Intro.css";
 import { motion } from "motion/react";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import avatar from "../img/pp.JPG";
+import jpHarbor from "../img/jp-harbor.jpg";
+import jpTorii from "../img/jp-torii.jpg";
+import jpGachapon from "../img/jp-gachapon.jpg";
+import jpSakura from "../img/jp-sakura.jpg";
+import jpCity from "../img/jp-city.jpg";
+import jpForest from "../img/jp-forest.jpg";
+
+const collage = [jpHarbor, jpTorii, jpGachapon, jpSakura, jpCity, jpForest];
 
 const focusTags = ["Python", "Automation", "ERPNext", "Motion Capture", "Shopify"];
 
@@ -15,18 +23,11 @@ export default function Intro() {
   return (
     <section id="Intro" className="hero">
       <div className="hero-masthead">
-        <span className="hero-banner-tag" aria-hidden="true">日本 · JAPAN</span>
-        <span className="hero-kana" aria-hidden="true">
-          ヴィンセント・リー
-        </span>
-        <motion.p
-          className="hero-kicker"
-          initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0, transition: { duration: 0.5 } }}
-          viewport={{ once: true }}
-        >
-          Automating the busywork so the real work gets done.
-        </motion.p>
+        <div className="hero-collage" aria-hidden="true">
+          {collage.map((src, i) => (
+            <img key={i} src={src} alt="" className="hero-collage-img" />
+          ))}
+        </div>
         <motion.h1
           className="hero-name"
           initial={{ opacity: 0, y: 14 }}
@@ -39,7 +40,6 @@ export default function Intro() {
         >
           Vincent Lee
         </motion.h1>
-        <span className="hero-photo-credit">Photographed in Japan</span>
       </div>
 
       <div className="hero-inner">
@@ -54,8 +54,8 @@ export default function Intro() {
           viewport={{ once: true }}
         >
           <p className="hero-bio">
-            <span className="hero-dropcap">I</span> work at the intersection
-            of automation, data, and systems. Right now I operate and
+            I work at the intersection of automation, data, and systems.
+            Right now I operate and
             troubleshoot motion-capture equipment that collects training data
             for Tesla&rsquo;s Optimus robot, and on my own time I build
             automation tooling, from Python scripts to a self-hosted
