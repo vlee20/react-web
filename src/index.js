@@ -6,7 +6,6 @@ import reportWebVitals from "./reportWebVitals";
 import Navbar from "./components/Navbar";
 import Header from "./components/Header";
 import ScrollProgress from "./components/ScrollProgress";
-import Marquee from "./components/Marquee";
 import "./styles/Navbar.css";
 import "./styles/styles.css";
 import Intro from "./pages/Intro";
@@ -46,10 +45,8 @@ root.render(
       <ScrollProgress />
       <Navbar />
       <Intro />
-      <Marquee />
       <Experience />
       <Skills />
-      <Marquee reverse />
       <Projects />
       <Contact />
       <Footer />
