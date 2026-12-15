@@ -23,13 +23,17 @@
 
 .hero-collage {
   position: absolute;
-  inset: 0;
+  top: -60px;
+  left: -30px;
+  right: -30px;
+  bottom: -60px;
   z-index: 0;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(2, 1fr);
   gap: 3px;
   background: #fff;
+  will-change: transform;
 }
 
 .hero-collage-img {
@@ -63,6 +67,21 @@
   line-height: 0.98;
   letter-spacing: -1px;
   text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+}
+
+.hero-name-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.08em;
+}
+
+.hero-name-word + .hero-name-word {
+  margin-left: 0.28em;
+}
+
+.hero-name-inner {
+  display: inline-block;
 }
 
 .hero-inner {

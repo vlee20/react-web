@@ -98,11 +98,15 @@ export default function Experience() {
               item.current ? "is-current" : ""
             }`}
             key={item.role + item.company}
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0, x: -48 }}
             whileInView={{
               opacity: 1,
-              y: 0,
-              transition: { duration: 0.4, delay: idx * 0.08 },
+              x: 0,
+              transition: {
+                duration: 0.55,
+                delay: idx * 0.1,
+                ease: [0.22, 1, 0.36, 1],
+              },
             }}
             viewport={{ once: true, margin: "-80px" }}
           >

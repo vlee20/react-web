@@ -16,6 +16,11 @@
   padding: 22px 24px;
   border-right: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
+  transition: background 0.2s ease;
+}
+
+.skill-group:hover {
+  background: var(--accent-soft);
 }
 
 .skill-group-head {

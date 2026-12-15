@@ -118,12 +118,13 @@ export default function Projects() {
           <motion.div
             className="panel project-card"
             key={project.title}
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0, y: 24 }}
             whileInView={{
               opacity: 1,
               y: 0,
-              transition: { duration: 0.4, delay: idx * 0.08 },
+              transition: { duration: 0.5, delay: idx * 0.08 },
             }}
+            whileHover={{ y: -6 }}
             viewport={{ once: true, margin: "-60px" }}
           >
             {project.image ? (

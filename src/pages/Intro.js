@@ -1,5 +1,6 @@
 import "../styles/Intro.css";
-import { motion } from "motion/react";
+import { useRef } from "react";
+import { motion, useScroll, useTransform } from "motion/react";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import avatar from "../img/pp.JPG";
 import jpHarbor from "../img/jp-harbor.jpg";
@@ -11,6 +12,17 @@ import jpForest from "../img/jp-forest.jpg";
 
 const collage = [jpHarbor, jpTorii, jpGachapon, jpSakura, jpCity, jpForest];
 
+const nameWords = ["Vincent", "Lee"];
+
+const nameContainer = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.14, delayChildren: 0.15 } },
+};
+const nameWord = {
+  hidden: { y: "115%" },
+  show: { y: "0%", transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] } },
+};
+
 const focusTags = ["Python", "Automation", "ERPNext", "Motion Capture", "Shopify"];
 
 const metaRows = [
@@ -20,25 +32,39 @@ const metaRows = [
 ];
 
 export default function Intro() {
+  const heroRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ["start start", "end start"],
+  });
+  const collageY = useTransform(scrollYProgress, [0, 1], ["0%", "-10%"]);
+  const collageScale = useTransform(scrollYProgress, [0, 1], [1, 1.1]);
+
   return (
-    <section id="Intro" className="hero">
+    <section id="Intro" className="hero" ref={heroRef}>
       <div className="hero-masthead">
-        <div className="hero-collage" aria-hidden="true">
+        <motion.div
+          className="hero-collage"
+          style={{ y: collageY, scale: collageScale }}
+          aria-hidden="true"
+        >
           {collage.map((src, i) => (
             <img key={i} src={src} alt="" className="hero-collage-img" />
           ))}
-        </div>
+        </motion.div>
         <motion.h1
           className="hero-name"
-          initial={{ opacity: 0, y: 14 }}
-          whileInView={{
-            opacity: 1,
-            y: 0,
-            transition: { duration: 0.5, delay: 0.08 },
-          }}
-          viewport={{ once: true }}
+          variants={nameContainer}
+          initial="hidden"
+          animate="show"
         >
-          Vincent Lee
+          {nameWords.map((w, i) => (
+            <span className="hero-name-word" key={i}>
+              <motion.span className="hero-name-inner" variants={nameWord}>
+                {w}
+              </motion.span>
+            </span>
+          ))}
         </motion.h1>
       </div>
 
