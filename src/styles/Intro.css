@@ -3,7 +3,7 @@
   padding: 44px 24px 72px;
 }
 
-/* ---------- Photo collage masthead ---------- */
+/* ---------- Holographic photo masthead ---------- */
 .hero-masthead {
   position: relative;
   z-index: 1;
@@ -17,68 +17,101 @@
   border-radius: var(--radius-lg);
   overflow: hidden;
   color: #fff;
-  background: #fff;
+  background: linear-gradient(150deg, #0b2a33 0%, #171046 100%);
   box-shadow: var(--shadow);
 }
 
-.hero-collage {
+/* ---------- Holographic moving photo stage ---------- */
+.holo-stage {
   position: absolute;
   inset: 0;
   z-index: 0;
   display: flex;
-  gap: 3px;
-  background: #fff;
-}
-
-.collage-col {
-  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(16px, 3.4vw, 34px);
   overflow: hidden;
 }
 
-.collage-col-track {
+.holo-row {
   display: flex;
-  flex-direction: column;
-  gap: 3px;
+  gap: 28px;
+  width: max-content;
+  padding: 0 14px;
   will-change: transform;
-  animation: collage-up 30s linear infinite;
 }
 
-.collage-col-1 .collage-col-track {
-  animation-name: collage-down;
-  animation-duration: 38s;
+.holo-row-left {
+  animation: holo-left 38s linear infinite;
 }
 
-.collage-col-2 .collage-col-track {
-  animation-duration: 24s;
+.holo-row-right {
+  animation: holo-right 30s linear infinite;
 }
 
-.collage-tile {
-  width: 100%;
+.holo-card {
+  position: relative;
+  flex: 0 0 auto;
+  width: clamp(150px, 19vw, 224px);
   aspect-ratio: 4 / 3;
+}
+
+.holo-trail {
+  position: absolute;
+  inset: -16px -36px;
+  border-radius: 24px;
+  background: linear-gradient(
+    90deg,
+    #ff6ec4,
+    #7a5cff,
+    #4df0ff,
+    #6cffb0,
+    #ffe66d,
+    #ff6ec4
+  );
+  background-size: 300% 100%;
+  filter: blur(18px);
+  opacity: 0.7;
+  animation: holo-shift 5s linear infinite;
+}
+
+.holo-card img {
+  position: relative;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  display: block;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
 }
 
-@keyframes collage-up {
+@keyframes holo-left {
   from {
-    transform: translateY(0);
+    transform: translateX(0);
   }
   to {
-    transform: translateY(-50%);
+    transform: translateX(-50%);
   }
 }
 
-@keyframes collage-down {
+@keyframes holo-right {
   from {
-    transform: translateY(-50%);
+    transform: translateX(-50%);
   }
   to {
-    transform: translateY(0);
+    transform: translateX(0);
+  }
+}
+
+@keyframes holo-shift {
+  to {
+    background-position: 300% 0;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .collage-col-track {
+  .holo-row,
+  .holo-trail {
     animation: none;
   }
 }
@@ -90,9 +123,9 @@
   z-index: 1;
   background: linear-gradient(
     180deg,
-    rgba(14, 43, 51, 0.1) 0%,
-    rgba(14, 43, 51, 0.24) 48%,
-    rgba(14, 43, 51, 0.82) 100%
+    rgba(8, 18, 26, 0) 0%,
+    rgba(8, 18, 26, 0) 50%,
+    rgba(8, 18, 26, 0.82) 100%
   );
 }
 
