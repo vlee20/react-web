@@ -23,24 +23,64 @@
 
 .hero-collage {
   position: absolute;
-  top: -60px;
-  left: -30px;
-  right: -30px;
-  bottom: -60px;
+  inset: 0;
   z-index: 0;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: repeat(2, 1fr);
+  display: flex;
   gap: 3px;
   background: #fff;
-  will-change: transform;
 }
 
-.hero-collage-img {
+.collage-col {
+  flex: 1;
+  overflow: hidden;
+}
+
+.collage-col-track {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  will-change: transform;
+  animation: collage-up 30s linear infinite;
+}
+
+.collage-col-1 .collage-col-track {
+  animation-name: collage-down;
+  animation-duration: 38s;
+}
+
+.collage-col-2 .collage-col-track {
+  animation-duration: 24s;
+}
+
+.collage-tile {
   width: 100%;
-  height: 100%;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   display: block;
+}
+
+@keyframes collage-up {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes collage-down {
+  from {
+    transform: translateY(-50%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collage-col-track {
+    animation: none;
+  }
 }
 
 .hero-masthead::after {

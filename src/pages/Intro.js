@@ -1,6 +1,5 @@
 import "../styles/Intro.css";
-import { useRef } from "react";
-import { motion, useScroll, useTransform } from "motion/react";
+import { motion } from "motion/react";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import avatar from "../img/pp.JPG";
 import jpHarbor from "../img/jp-harbor.jpg";
@@ -9,8 +8,14 @@ import jpGachapon from "../img/jp-gachapon.jpg";
 import jpSakura from "../img/jp-sakura.jpg";
 import jpCity from "../img/jp-city.jpg";
 import jpForest from "../img/jp-forest.jpg";
+import jpLake from "../img/jp-lake.jpg";
 
-const collage = [jpHarbor, jpTorii, jpGachapon, jpSakura, jpCity, jpForest];
+// Three columns that scroll vertically in alternating directions.
+const collageCols = [
+  [jpHarbor, jpGachapon, jpForest],
+  [jpTorii, jpSakura, jpCity],
+  [jpLake, jpForest, jpGachapon],
+];
 
 const nameWords = ["Vincent", "Lee"];
 
@@ -32,26 +37,20 @@ const metaRows = [
 ];
 
 export default function Intro() {
-  const heroRef = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: heroRef,
-    offset: ["start start", "end start"],
-  });
-  const collageY = useTransform(scrollYProgress, [0, 1], ["0%", "-10%"]);
-  const collageScale = useTransform(scrollYProgress, [0, 1], [1, 1.1]);
-
   return (
-    <section id="Intro" className="hero" ref={heroRef}>
+    <section id="Intro" className="hero">
       <div className="hero-masthead">
-        <motion.div
-          className="hero-collage"
-          style={{ y: collageY, scale: collageScale }}
-          aria-hidden="true"
-        >
-          {collage.map((src, i) => (
-            <img key={i} src={src} alt="" className="hero-collage-img" />
+        <div className="hero-collage" aria-hidden="true">
+          {collageCols.map((col, ci) => (
+            <div className={`collage-col collage-col-${ci}`} key={ci}>
+              <div className="collage-col-track">
+                {[...col, ...col].map((src, i) => (
+                  <img key={i} src={src} alt="" className="collage-tile" />
+                ))}
+              </div>
+            </div>
           ))}
-        </motion.div>
+        </div>
         <motion.h1
           className="hero-name"
           variants={nameContainer}
