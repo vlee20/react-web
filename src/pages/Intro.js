@@ -10,10 +10,12 @@ import jpCity from "../img/jp-city.jpg";
 import jpForest from "../img/jp-forest.jpg";
 import jpLake from "../img/jp-lake.jpg";
 
-// Two rows of photos that drift horizontally in opposite directions,
-// each trailing a holographic glow.
-const holoRowA = [jpHarbor, jpTorii, jpGachapon, jpCity, jpForest];
-const holoRowB = [jpLake, jpSakura, jpForest, jpHarbor, jpGachapon];
+// Three columns that scroll vertically in alternating directions.
+const collageCols = [
+  [jpHarbor, jpGachapon, jpForest],
+  [jpTorii, jpSakura, jpCity],
+  [jpLake, jpForest, jpGachapon],
+];
 
 const nameWords = ["Vincent", "Lee"];
 
@@ -38,23 +40,16 @@ export default function Intro() {
   return (
     <section id="Intro" className="hero">
       <div className="hero-masthead">
-        <div className="holo-stage" aria-hidden="true">
-          <div className="holo-row holo-row-left">
-            {[...holoRowA, ...holoRowA].map((src, i) => (
-              <div className="holo-card" key={`a${i}`}>
-                <span className="holo-trail" />
-                <img src={src} alt="" />
+        <div className="hero-collage" aria-hidden="true">
+          {collageCols.map((col, ci) => (
+            <div className={`collage-col collage-col-${ci}`} key={ci}>
+              <div className="collage-col-track">
+                {[...col, ...col].map((src, i) => (
+                  <img key={i} src={src} alt="" className="collage-tile" />
+                ))}
               </div>
-            ))}
-          </div>
-          <div className="holo-row holo-row-right">
-            {[...holoRowB, ...holoRowB].map((src, i) => (
-              <div className="holo-card" key={`b${i}`}>
-                <span className="holo-trail" />
-                <img src={src} alt="" />
-              </div>
-            ))}
-          </div>
+            </div>
+          ))}
         </div>
         <motion.h1
           className="hero-name"
